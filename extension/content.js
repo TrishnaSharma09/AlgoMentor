@@ -1,0 +1,1 @@
+console.log("AlgoMentor loaded on LeetCode");
